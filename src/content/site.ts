@@ -3,6 +3,8 @@
 export const site = {
   /** Production origin, no trailing slash — for canonical / OG URLs. */
   url: "https://aditya.aditeraction.com",
+  /** Last content update — drives sitemap lastmod and ProfilePage dateModified. */
+  lastModified: "2026-12-02",
 };
 
 /** Launch flags — controls stay hidden until their step ships (08 menu, 12 sound). */
@@ -45,6 +47,9 @@ export const about: AboutContent = {
     { label: "Based in", value: "Noida, India" },
     { label: "Role", value: "Full-Stack SDE" },
     { label: "Stack", value: "TypeScript · React · Node · PostgreSQL" },
+    { label: "Education", value: "B.Tech CSE · Maharishi University" },
+    { label: "Current", value: "Good Omen Ventures" },
+    { label: "Founder", value: "Aditeraction" },
     { label: "Status", value: "Open to SDE · FDE · Founder's Office roles" },
   ],
 };

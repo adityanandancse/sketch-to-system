@@ -1,0 +1,39 @@
+# Aditya Nandan
+
+Aditya Nandan is a Full-Stack Software Engineer based in Noida, India. Aditya Nandan designs and builds production systems end to end — from the first sketch on paper to software running in production — across product thinking, interface design, front-end, back-end, databases and edge deployment.
+
+## Role
+Aditya Nandan is a Full-Stack Software Engineer (SDE / FDE), open to SDE, FDE and Founder's Office roles.
+
+## Location
+Aditya Nandan is based in Noida, India.
+
+## Education
+Aditya Nandan holds a B.Tech in Computer Science and Engineering from Maharishi University of Information Technology (2020–2024).
+
+## Current work
+Aditya Nandan works at Good Omen Ventures, where Aditya Nandan leads all software development and architected the company's ERP end to end as the sole engineer — used daily by 150+ people across two plants.
+
+## Aditeraction
+Aditya Nandan is the founder of Aditeraction (https://aditeraction.com), a design and engineering studio founded in 2019 and now run by an independent team.
+
+## Projects
+- Operations Platform — an end-to-end ERP running a two-plant textile business (stock, orders, approvals, cutting, dispatch, retail production), used daily by 150+ people.
+- Private B2B Catalogue — a private wholesale fabric catalogue on web and iOS, wired live to the ERP, with online ordering and instant proforma invoices: https://app.brixonitaly.com
+- AB Measure — a bespoke measurement system for a couture label, capturing garment-ready measurement sheets, reference photos and voice notes on a phone.
+- Commerce Storefronts — two custom Shopify storefronts for an Indian couture house, built in Liquid with no third-party apps: https://www.achinbindlish.com and https://abnbeyond.com
+- Swatch Scanner — a capture-and-catalogue tool that OCRs the article number off a fabric swatch label and files the image against it: https://swatch-scanner.achinbindlish.workers.dev/
+- Encrypted QR — password-protected QR codes; an open-source fork (MIT) redesigned end to end: https://encrypt-decryptqr.vercel.app
+
+## Skills
+React, TypeScript, Next.js, TanStack Start, Tailwind CSS, Supabase, PostgreSQL, Cloudflare Workers, Node.js, ERP systems, full-stack development.
+
+## Profiles
+- LinkedIn: https://www.linkedin.com/in/theadityanandan
+- GitHub: https://github.com/adityanandancse
+- LeetCode: https://leetcode.com/u/Adityanandancse
+- Aditeraction: https://aditeraction.com/about
+
+## Contact
+Email: cse.adityanandan@gmail.com
+Website: https://aditya.aditeraction.com

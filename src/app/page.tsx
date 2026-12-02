@@ -7,10 +7,17 @@ import Experience from "@/components/sections/Experience";
 import Impact from "@/components/sections/Impact";
 import Contact from "@/components/sections/Contact";
 import Footer from "@/components/sections/Footer";
+import { homeJsonLd } from "@/lib/structuredData";
 
 export default function Home() {
   return (
     <main>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(homeJsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
       <Hero />
       <About />
       <Marquee />

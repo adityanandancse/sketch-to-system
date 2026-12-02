@@ -1,21 +1,23 @@
 import type { Metadata, Viewport } from "next";
 import { fontVars } from "@/lib/fonts";
-import { contact, experience, profile, site } from "@/content/site";
+import { site } from "@/content/site";
 import SmoothScroll from "@/components/providers/SmoothScroll";
 import TopBar from "@/components/ui/TopBar";
 import "./globals.css";
 
 const title = "Aditya Nandan — Full-Stack Software Engineer";
 const description =
-  "Full-stack engineer who builds and runs production systems end to end — ERP, B2B catalogue, mobile and commerce. 6 production apps, 150+ daily users. Open to SDE, FDE and Founder's Office roles.";
+  "Aditya Nandan is a full-stack software engineer in Noida, India, building ERP systems, B2B catalogues and web platforms with React, TypeScript, Supabase and Cloudflare Workers. Founder of Aditeraction.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: title, template: "%s — Aditya Nandan" },
+  title: { default: title, template: "%s | Aditya Nandan" },
   description,
   alternates: { canonical: "/" },
   openGraph: {
-    type: "website",
+    type: "profile",
+    firstName: "Aditya",
+    lastName: "Nandan",
     url: "/",
     siteName: "Aditya Nandan",
     title,
@@ -53,41 +55,10 @@ export const viewport: Viewport = {
   colorScheme: "dark light",
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  name: profile.name,
-  jobTitle: profile.role,
-  url: site.url,
-  email: `mailto:${contact.email}`,
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Noida",
-    addressCountry: "IN",
-  },
-  sameAs: contact.socials.map((social) => social.href),
-  alumniOf: experience.education.school,
-  worksFor: { "@type": "Organization", name: "Good Omen Ventures" },
-  knowsAbout: [
-    "TypeScript",
-    "React",
-    "PostgreSQL",
-    "Supabase",
-    "Cloudflare Workers",
-    "System design",
-  ],
-};
-
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={fontVars}>
       <body>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
-          }}
-        />
         <SmoothScroll>
           <TopBar />
           {children}
